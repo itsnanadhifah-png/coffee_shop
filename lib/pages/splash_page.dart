@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:testflt/pages/main_page.dart';
 import 'home_page.dart';
 
 class SplashPage extends StatelessWidget {
@@ -62,7 +63,7 @@ class SplashPage extends StatelessWidget {
                     onPressed: () {
                       Navigator.pushReplacement(
                         context,
-                        MaterialPageRoute(builder: (_) => HomePage()),
+                        MaterialPageRoute(builder: (_) => MainPage()),
                       );
                     },
                     child: const Text("Get Started"),
